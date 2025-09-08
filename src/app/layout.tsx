@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'PillCheck AI',
-  description: 'Identify Pills Safely with AI',
+  title: 'MediTranslate AI',
+  description: 'Understand your medication in your language',
 };
 
 export default function RootLayout({

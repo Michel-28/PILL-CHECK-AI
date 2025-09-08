@@ -1,4 +1,4 @@
-import { PillIdentifier } from '@/components/pill-identifier';
+import { MedicineFinder } from '@/components/medicine-finder';
 import { Logo } from '@/components/icons';
 
 export default function Home() {
@@ -7,13 +7,13 @@ export default function Home() {
       <header className="flex flex-col items-center text-center mb-8">
         <Logo className="h-12 w-12 mb-2 text-primary" />
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground font-headline">
-          PillCheck AI
+          MediTranslate AI
         </h1>
         <p className="text-muted-foreground mt-2 text-lg">
-          Identify Pills Safely with AI
+          Understand your medication in your language
         </p>
       </header>
-      <PillIdentifier />
+      <MedicineFinder />
       <footer className="mt-auto pt-8 text-center text-sm text-muted-foreground">
         <p>
           Disclaimer: This tool is for informational purposes only and is not a
